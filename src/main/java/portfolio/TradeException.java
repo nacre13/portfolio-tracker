@@ -5,4 +5,8 @@ class TradeException extends RuntimeException {
     TradeException(String message) {
         super(message);
     }
+
+    static TradeException atLine(int lineNumber, String message) {
+        return new TradeException("Line " + lineNumber + ": " + message);
+    }
 }
