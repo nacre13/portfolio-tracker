@@ -1,0 +1,4 @@
+date,symbol,side,quantity,price
+2025-01-06,DEMO,BUY,10,100
+2025-01-07,DEMO,BUY,5,120
+2025-01-08,DEMO,SELL,12,150
